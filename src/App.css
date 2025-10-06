@@ -1,0 +1,53 @@
+@import url('https://fonts.googleapis.com/css2?family=Bitcount+Grid+Double:wght@100..900&display=swap');
+
+.fontzahrin {
+  font-family: "Bitcount Grid Double", system-ui;
+  font-weight: 450;
+}
+
+.cardContainer {
+  display: flex;
+  justify-content: center; 
+  gap: 20px;               
+  flex-wrap: wrap;
+  margin-top: 40px;         
+}
+
+.card {
+  display: inline-block;
+  width: 30%; 
+  margin: 10px;
+  vertical-align: top; 
+  text-align: center;
+}
+
+.button {
+  border-radius: 10px;
+  width: 70%; 
+  background-color: rgb(210, 187, 214);
+  color: rgb(65, 63, 63);
+  margin-top: 10px;
+  padding: 10px;
+  cursor: pointer;
+  display: inline-block;
+}
+
+.resetButton {
+  border-radius: 10px;
+  width: 70%; 
+  background-color: rgb(210, 187, 214);
+  color: rgb(65, 63, 63);
+  margin-top: 10px;
+  padding: 10px;
+  cursor: pointer;
+  display: inline-block;
+}
+
+.imageloopy {
+  width: 60%; 
+  height: auto;
+  border-radius: 20px;
+  cursor: pointer;
+  margin-top: 38px;
+}
+
